@@ -8,5 +8,6 @@ namespace BibliotecaScolastica
 {
     internal class Biblioteca
     {
+
     }
 }
